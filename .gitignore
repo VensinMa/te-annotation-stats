@@ -1,0 +1,12 @@
+# Output files
+TE_summary_table*.txt
+TE_summary_table*.tsv
+TE_summary_table*.html
+
+# Input data files
+*.fasta.out
+*.merged.annot
+
+# Python
+__pycache__/
+*.pyc
